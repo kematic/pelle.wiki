@@ -1,0 +1,47 @@
+Overview of nodes
+
+|Node|Byte Length|Byte 0|Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|Byte 6|Byte 7|
+|454|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|455|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|513|8|N/A|N/A|Fanspeed(LB)|Fanspeed(HB)|N/A|N/A|N/A|N/A|
+|576|4|N/A|N/A|N/A|N/A|
+|577|4|N/A|N/A|N/A|N/A|
+|578|4|N/A|N/A|N/A|N/A|
+|579|4|N/A|N/A|N/A|N/A|
+|580|4|N/A|N/A|N/A|N/A|
+|581|4|N/A|N/A|N/A|N/A|
+|582|4|N/A|N/A|N/A|N/A|
+|583|4|N/A|N/A|N/A|N/A|
+|592|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|710|8|Kettle_temp(LB)|Kettle_temp(HB)|Room_temp(LB)|Room_temp(HB)|VVB_temp(LB)|VVB_temp(HB)|Circuit_temp(LB)|Circuit_temp(HB)|
+|711|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|832|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|833|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|834|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|835|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|836|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|837|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|838|8|N/A|N/A|Retarder_ON/OFF|N/A|N/A|N/A|N/A|N/A|
+|839|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|966|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|967|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1088|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1089|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1090|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1091|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1092|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1093|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1094|8|Feeder_ON/OFF|N/A|VVBpump_ON/OFF|N/A|N/A|N/A|N/A|N/A|
+|1095|8|N/A|N/A|N/A|N/A|Outdoor_temp(LB)|Outdoor_temp(HB)|Lux(LB)|Lux(HB)|
+|1222|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1223|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1344|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1345|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1346|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1347|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1348|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1349|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1350|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1351|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|1862|1|heartbeat - module 5|
+|1863|1|heartbeat - module 6|
