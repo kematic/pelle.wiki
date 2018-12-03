@@ -1,4 +1,14 @@
-Overview of nodes
+*** CANbus:
+
+Baudrate: 125kb/s
+
+Most bytes are paired, meaning byte 0 & 1 are together, 2 & 3 etc.
+Since a byte is only 8 bit and analog resolution is 12 bit, all bytes are mentioned with (HB) and (LB) if they need to be together before conversion.
+
+Simple formula is: (HB * 256) + LB
+
+
+*** Overview of nodes
 
 |Node|Byte Length|Byte 0|Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|Byte 6|Byte 7|
 |454|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
@@ -13,7 +23,7 @@ Overview of nodes
 |582|4|N/A|N/A|N/A|N/A|
 |583|4|N/A|N/A|N/A|N/A|
 |592|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|710|8|Kettle_temp(LB)|Kettle_temp(HB)|Room_temp(LB)|Room_temp(HB)|VVB_temp(LB)|VVB_temp(HB)|Circuit_temp(LB)|Circuit_temp(HB)|
+|710|8|Kettle_temp(LB)|Kettle_temp(HB)|N/A|N/A|VVB_temp(LB)|VVB_temp(HB)|Forward_temp(LB)|Forward_temp(HB)|
 |711|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |832|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |833|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
@@ -21,7 +31,7 @@ Overview of nodes
 |835|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |836|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |837|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|838|8|N/A|N/A|Retarder_ON/OFF|N/A|N/A|N/A|N/A|N/A|
+|838|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |839|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |966|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |967|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
