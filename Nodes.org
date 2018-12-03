@@ -13,6 +13,7 @@ Simple formula is: (HB * 256) + LB
 |Node|Byte Length|Byte 0|Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|Byte 6|Byte 7|
 |454|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |455|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|464|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |513|8|N/A|N/A|Fanspeed(LB)|Fanspeed(HB)|N/A|N/A|N/A|N/A|
 |576|4|N/A|N/A|N/A|N/A|
 |577|4|N/A|N/A|N/A|N/A|
@@ -25,6 +26,7 @@ Simple formula is: (HB * 256) + LB
 |592|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |710|8|Kettle_temp(LB)|Kettle_temp(HB)|N/A|N/A|VVB_temp(LB)|VVB_temp(HB)|Forward_temp(LB)|Forward_temp(HB)|
 |711|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
+|720|8|Amps(LB)|Amps(HB)|Probe_temp(LB)|Probe_temp(HB)|Vgnd(LB)|Vgnd(HB)|Oxygen(LB)|Oxygen(HB)|
 |832|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |833|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |834|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
@@ -55,3 +57,4 @@ Simple formula is: (HB * 256) + LB
 |1351|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
 |1862|1|heartbeat - module 5|
 |1863|1|heartbeat - module 6|
+|1872|1|heartbeat - module Lamba|
