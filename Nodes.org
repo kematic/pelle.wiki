@@ -7,54 +7,52 @@ Since a byte is only 8 bit and analog resolution is 12 bit, all bytes are mentio
 
 Simple formula is: (HB * 256) + LB
 
+Node id must be seen as a HEX value in order to make sense of it.
 
-*** Overview of nodes
+1088dec in hex is 0x540 this gives the following.
 
-|Node|Byte Length|Byte 0|Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|Byte 6|Byte 7|
-|454|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|455|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|464|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|513|8|N/A|N/A|Fanspeed(LB)|Fanspeed(HB)|N/A|N/A|N/A|N/A|
-|576|4|N/A|N/A|N/A|N/A|
-|577|4|N/A|N/A|N/A|N/A|
-|578|4|N/A|N/A|N/A|N/A|
-|579|4|N/A|N/A|N/A|N/A|
-|580|4|N/A|N/A|N/A|N/A|
-|581|4|N/A|N/A|N/A|N/A|
-|582|4|N/A|N/A|N/A|N/A|
-|583|4|N/A|N/A|N/A|N/A|
-|592|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|710|8|Kettle_temp(LB)|Kettle_temp(HB)|N/A|N/A|VVB_temp(LB)|VVB_temp(HB)|Forward_temp(LB)|Forward_temp(HB)|
-|711|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|720|8|Amps(LB)|Amps(HB)|Probe_temp(LB)|Probe_temp(HB)|Vgnd(LB)|Vgnd(HB)|Oxygen(LB)|Oxygen(HB)|
-|832|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|833|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|834|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|835|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|836|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|837|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|838|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|839|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|966|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|967|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1088|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1089|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1090|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1091|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1092|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1093|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1094|8|Feeder_ON/OFF|N/A|VVBpump_ON/OFF|N/A|N/A|N/A|N/A|N/A|
-|1095|8|N/A|N/A|N/A|N/A|Outdoor_temp(LB)|Outdoor_temp(HB)|Lux(LB)|Lux(HB)|
-|1222|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1223|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1344|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1345|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1346|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1347|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1348|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1349|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1350|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1351|8|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|
-|1862|1|heartbeat - module 5|
-|1863|1|heartbeat - module 6|
-|1872|1|heartbeat - module Lamba|
+5 = Telegram number.
+
+4 = Telegram type.
+
+0 = Node number selected with dip-switches.
+
+Since all CAN I/O modules are the same, we know that the telegram setup is indentical for all, only with the node number changing.
+
+*** Telegram structure of modules 0 to 7
+For modules 0 to 7 the same decipher is used.
+
+Information coming from module.
+|ID|Bytes|Byte 0|Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|Byte 6|Byte 7|
+|0x1c0|8|TBD|TBD|TBD|TBD|TBD|TBD|TBD|TBD|
+|0x2c0|8|IN01(LB)|IN01(HB)|IN02(LB)|IN02(HB)|IN03(LB)|IN03(HB)|IN04(LB)|IN04(HB)|
+|0x3c0|8|IN05(LB)|IN05(HB)|IN06(LB)|IN06(HB)|IN07(LB)|IN07(HB)|IN08(LB)|IN08(HB)|
+|0x4c0|8|IN09(LB)|IN09(HB)|IN10(LB)|IN10(HB)|IN11(LB)|IN11(HB)|IN12(LB)|IN12(HB)|
+
+Information sent to module.
+|ID|Bytes|Byte 0|Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|Byte 6|Byte 7|
+|0x240|4|TBD|TBD|TBD|TBD|
+|0x340|8|AO01(LB)|AO01(HB)|AO02(LB)|AO02(HB)|TBD|TBD|TBD|TBD|
+|0x440|8|AO03(LB)|AO03(HB)|AO04(LB)|AO04(HB)|TBD|TBD|TBD|TBD|
+|0x540|8|TBD|TBD|TBD|TBD|TBD|TBD|TBD|TBD|
+
+HeartBeat telegram sent from module.
+|ID|Bytes|Byte 0|
+|0x740|1|HB|
+
+Refer to the installation manual for information on the individual in and outputs.
+
+*** Telegram structure of the lambda module
+The lambda module have a customized setup, so the telegrams isn't equal to the rest.
+Information coming from module.
+|ID|Bytes|
+|0x1d0|8|
+|0x2d0|8|
+Information sent to module.
+|ID|Bytes|
+|0x250|8|
+HeartBeat telegram sent from module.
+|ID|Bytes|Byte 0|
+|0x750|1|HB|
+
+In the installation manual for the lambda module ML-2 specifics are for all canbus messages.
