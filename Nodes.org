@@ -31,10 +31,12 @@ Information coming from module.
 
 Information sent to module.
 |ID|Bytes|Byte 0|Byte 1|Byte 2|Byte 3|Byte 4|Byte 5|Byte 6|Byte 7|
-|0x240|4|TBD|TBD|TBD|TBD|
+|0x240|4|DO01-06|TBD|TBD|TBD|
 |0x340|8|AO01(LB)|AO01(HB)|AO02(LB)|AO02(HB)|TBD|TBD|TBD|TBD|
 |0x440|8|AO03(LB)|AO03(HB)|AO04(LB)|AO04(HB)|TBD|TBD|TBD|TBD|
 |0x540|8|TBD|TBD|TBD|TBD|TBD|TBD|TBD|TBD|
+0x240 Byte 0, bits 1 to 6 are used to control DO01 to 06.
+
 
 HeartBeat telegram sent from module.
 |ID|Bytes|Byte 0|
