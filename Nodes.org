@@ -44,6 +44,7 @@ HeartBeat telegram sent from module.
 
 Refer to the installation manual for information on the individual in and outputs.
 
+[[https://www.estyma.pl/wp-content/uploads/2018/10/604en.pdf]]
 *** Telegram structure of the lambda module
 The lambda module have a customized setup, so the telegrams isn't equal to the rest.
 Information coming from module.
@@ -58,3 +59,5 @@ HeartBeat telegram sent from module.
 |0x750|1|HB|
 
 In the installation manual for the lambda module ML-2 specifics are for all canbus messages.
+
+[[https://www.estyma.pl/wp-content/uploads/2018/11/613-en1.pdf]]
