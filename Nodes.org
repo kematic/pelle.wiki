@@ -61,3 +61,16 @@ HeartBeat telegram sent from module.
 In the installation manual for the lambda module ML-2 specifics are for all canbus messages.
 
 [[https://www.estyma.pl/wp-content/uploads/2018/11/613-en1.pdf]]
+
+*** Telegram structure of External module like Bia24 and Vide
+Information coming from Bia24 / Vide
+|ID|Bytes|
+|0x604|8|
+Information sent to module.
+|ID|Bytes|
+|0x584|8|
+HeartBeat telegram sent from module.
+|ID|Bytes|Byte 0|
+|0x75c|1|HB|
+
+More information about Byte structure in these telegrams at the Telegram Wiki (to come)
