@@ -74,4 +74,4 @@ HeartBeat telegram sent from module.
 |ID|Bytes|Byte 0|
 |0x75c|1|HB|
 
-More information about Byte structure in these telegrams at the Telegram Wiki (to come)
+More information about Byte structure in these telegrams at the Telegram [[https://github.com/kematic/pelle/wiki/Vide.Net-Bia24][Wiki]]
