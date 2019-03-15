@@ -1,4 +1,5 @@
 *** CANbus:
+System uses CANopen for application layer of the CANbus protocol, please refer to this [[https://www.nikhef.nl/pub/departments/ct/po/doc/CANopen30.pdf][link]] for more information.
 
 Baudrate: 125kb/s
 
